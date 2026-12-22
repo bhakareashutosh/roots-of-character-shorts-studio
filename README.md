@@ -50,9 +50,9 @@ npm run studio
 
 | Mode | Voice (`gemini-3.8-flash-tts`) | Score (`lyria-4`) | Visuals | Est. Total |
 | :--- | :--- | :--- | :--- | :--- |
-| **Stills Cinema** (default, fast) | ~\$0.01 | \$0.10 | Nano Banana 9:16 stills (Ken Burns + Remotion FX) | **~\$0.12 / Short** |
-| **Hybrid Hero Video** | ~\$0.01 | \$0.10 | 3–4 hero `720p` Omni Flash clips + stills | **~\$1.80–\$2.80 / Short** |
-| **Full `1080p` Omni Video** | ~\$0.01 | \$0.10 | All ~50s animated at `1080p` | **~\$5.45 / Short** |
+| **Stills Cinema** (default, fast) | ~$0.01 | $0.10 | Nano Banana 9:16 stills (Ken Burns + Remotion FX) | **~$0.12 / Short** |
+| **Hybrid Hero Video** | ~$0.01 | $0.10 | 3–4 hero `720p` Omni Flash clips + stills | **~$1.80–$2.80 / Short** |
+| **Full `1080p` Omni Video** | ~$0.01 | $0.10 | All ~50s animated at `1080p` | **~$5.45 / Short** |
 
 ---
 
@@ -70,3 +70,8 @@ Open this repository in Antigravity (or any compatible agent) and simply paste y
 > "Create the next episode of *Roots of Character* from this script: ..."
 
 The agent automatically reads `AGENTS.md`, `project/SERIES_CONTEXT.md`, and `.agents/skills/shorts-producer/SKILL.md` — zero lost context!
+
+👉 **New here? Read [`PROMPTING_GUIDE.md`](./PROMPTING_GUIDE.md)** for:
+- Step-by-step clone → first Reel checklist
+- Copy-paste prompt templates (script-to-Reel, hybrid hero video, voice swap, revisions, hashtags)
+- Audio, visual safe-zone, cost, and Git safety rules to follow
