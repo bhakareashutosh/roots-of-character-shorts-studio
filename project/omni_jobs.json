@@ -1,0 +1,58 @@
+[
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Lord Hanuman sits calmly and contemplatively on dark coastal sandstone rocks at dusk. Real ocean waves roll gently in the background sending soft sea mist. A gentle evening breeze softly moves his hair and golden-saffron dhoti fabric. Slow, reverent cinematic camera push-in. Golden dust motes drift through warm amber twilight. Gentle ambient ocean waves and soft wind. No dialogue, no text, no extra characters.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_01.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 8,
+    "output": "public/assets/jambavan_hanuman_elders/video_01.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Wide dramatic coastal cliff view of ancient India at twilight. Lord Hanuman sits still in quiet humility in the foreground while silhouettes of Vanara warriors stand on the cliffs watching huge dark roaring ocean waves crash with white sea spray. Slow majestic camera pan right across the sea horizon. Ambient sound of distant ocean surf. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_02.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 6,
+    "output": "public/assets/jambavan_hanuman_elders/video_02.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: On the ancient twilight seashore, wise bear-king Jambavan Ji gently presses his reassuring hand on seated Lord Hanuman's shoulder and nods with deep fatherly warmth as Hanuman looks up into his eyes with slowly awakening determination. Warm amber glow gently brightens between them, golden dust motes swirl softly. Slow reverent push-in. Quiet ocean wind. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_03.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 9,
+    "output": "public/assets/jambavan_hanuman_elders/video_03.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Heroic, deeply reverent portrait of Lord Hanuman standing tall on the ancient ocean cliffs as he awakens to his limitless divine power. Brilliant golden-amber aura and ethereal glowing light rays swirl upward majestically around his shoulders while twilight storm clouds part behind him with celestial sunbeams. Subtle wind lifts his hair and sash, serene resolute expression, golden embers rise upward. Slow epic camera pull-back. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_04.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 9,
+    "output": "public/assets/jambavan_hanuman_elders/video_04.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Quiet golden-hour Indian home veranda. A young Indian man sits thoughtfully on wooden steps, gently exhaling with quiet self-doubt while late-afternoon amber sunbeams drift slowly through carved wooden pillars and tulsi leaves sway softly in a gentle breeze. Floating dust motes in warm light. Subtle intimate slow camera drift inward. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_05.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 5,
+    "output": "public/assets/jambavan_hanuman_elders/video_05.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Heartwarming golden-hour Indian home courtyard. A loving silver-haired grandfather gently squeezes the young Indian adult's shoulder with a serene, wise smile. Hope and calm confidence slowly light up the young person's eyes as they share a quiet, meaningful nod in warm amber sunlight filtering through floating dust motes. Slow tender camera push-in. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_06.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 10,
+    "output": "public/assets/jambavan_hanuman_elders/video_06.mp4"
+  },
+  {
+    "prompt": "Use this image as the starting frame. In a single unbroken continuous cinematic shot, no scene cuts: Serene devotional twilight composition. The single traditional brass diya oil lamp flickers gently with a warm living golden flame on carved stone, casting soft dancing amber light. Faint golden bokeh embers drift slowly upward beneath the dark banyan roots against a calm deep twilight indigo sky. Extremely peaceful, subtle slow zoom in. No dialogue, no text.",
+    "first_frame": "public/assets/jambavan_hanuman_elders/scene_07.jpg",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 10,
+    "output": "public/assets/jambavan_hanuman_elders/video_07.mp4"
+  }
+]

@@ -1,0 +1,681 @@
+{
+  "title": "श्रीराम और भरत — सच्चा भ्रातृप्रेम",
+  "slug": "ram_bharat_brotherly_love",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 45.34,
+  "theme": "ancient-gold",
+  "brandingText": "Roots of Character  |  Ashutosh S. Bhakare",
+  "hookText": "Roots of Character:\nBy Ashutosh S. Bhakare",
+  "hookDurationSec": 4.4,
+  "bloomAtSecs": [
+    6.96,
+    19.9
+  ],
+  "closingCard": {
+    "lines": [
+      "Roots of Character"
+    ],
+    "author": "— By Ashutosh S. Bhakare",
+    "startSec": 41.64
+  },
+  "voiceover": "assets/ram_bharat_brotherly_love/final_audio.wav",
+  "voiceoverVolume": 1.0,
+  "particles": true,
+  "progressBar": true,
+  "vignette": true,
+  "captionChunkSize": 3,
+  "scenes": [
+    {
+      "id": "s1_forest_arrival",
+      "media": "assets/ram_bharat_brotherly_love/scene_01.jpg",
+      "startSec": 0.0,
+      "endSec": 5.76,
+      "motion": "zoom-in",
+      "transition": "cut"
+    },
+    {
+      "id": "s2_vandevi_prayer",
+      "media": "assets/ram_bharat_brotherly_love/scene_02.jpg",
+      "startSec": 5.76,
+      "endSec": 13.34,
+      "motion": "pan-right",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.55
+    },
+    {
+      "id": "s3_vandevi_wonder",
+      "media": "assets/ram_bharat_brotherly_love/scene_03.jpg",
+      "startSec": 13.34,
+      "endSec": 19.9,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.5
+    },
+    {
+      "id": "s4_ram_compassion",
+      "media": "assets/ram_bharat_brotherly_love/scene_04.jpg",
+      "startSec": 19.9,
+      "endSec": 33.52,
+      "motion": "drift-zoom",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.65
+    },
+    {
+      "id": "s5_bharat_padukas",
+      "media": "assets/ram_bharat_brotherly_love/scene_05.jpg",
+      "startSec": 33.52,
+      "endSec": 41.64,
+      "motion": "zoom-out",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.6
+    },
+    {
+      "id": "s6_closing_card",
+      "media": "assets/ram_bharat_brotherly_love/scene_06.jpg",
+      "startSec": 41.64,
+      "endSec": 45.34,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.75
+    }
+  ],
+  "captions": [
+    {
+      "word": "वनवास",
+      "startSec": 0.0,
+      "endSec": 0.7
+    },
+    {
+      "word": "के",
+      "startSec": 0.7,
+      "endSec": 0.9
+    },
+    {
+      "word": "दौरान",
+      "startSec": 0.9,
+      "endSec": 1.44
+    },
+    {
+      "word": "जब",
+      "startSec": 1.44,
+      "endSec": 1.86
+    },
+    {
+      "word": "श्री",
+      "startSec": 1.86,
+      "endSec": 2.22
+    },
+    {
+      "word": "राम",
+      "startSec": 2.22,
+      "endSec": 2.54
+    },
+    {
+      "word": "को",
+      "startSec": 2.54,
+      "endSec": 2.68
+    },
+    {
+      "word": "पता",
+      "startSec": 2.68,
+      "endSec": 3.0
+    },
+    {
+      "word": "चला",
+      "startSec": 3.0,
+      "endSec": 3.32
+    },
+    {
+      "word": "कि",
+      "startSec": 3.32,
+      "endSec": 3.52
+    },
+    {
+      "word": "भरत",
+      "startSec": 3.52,
+      "endSec": 3.88,
+      "emphasis": true
+    },
+    {
+      "word": "उन्हें",
+      "startSec": 3.88,
+      "endSec": 4.14
+    },
+    {
+      "word": "वापस",
+      "startSec": 4.14,
+      "endSec": 4.54
+    },
+    {
+      "word": "ले",
+      "startSec": 4.54,
+      "endSec": 4.7
+    },
+    {
+      "word": "जाने",
+      "startSec": 4.7,
+      "endSec": 4.98
+    },
+    {
+      "word": "आ",
+      "startSec": 4.98,
+      "endSec": 5.18
+    },
+    {
+      "word": "रहे",
+      "startSec": 5.18,
+      "endSec": 5.48
+    },
+    {
+      "word": "हैं",
+      "startSec": 5.48,
+      "endSec": 5.76
+    },
+    {
+      "word": "तो",
+      "startSec": 5.76,
+      "endSec": 6.0
+    },
+    {
+      "word": "उन्होंने",
+      "startSec": 6.0,
+      "endSec": 6.32
+    },
+    {
+      "word": "वन",
+      "startSec": 6.32,
+      "endSec": 6.54
+    },
+    {
+      "word": "देवी",
+      "startSec": 6.54,
+      "endSec": 6.94
+    },
+    {
+      "word": "से",
+      "startSec": 6.94,
+      "endSec": 7.12
+    },
+    {
+      "word": "कहा",
+      "startSec": 7.12,
+      "endSec": 7.5
+    },
+    {
+      "word": "देवी",
+      "startSec": 7.7,
+      "endSec": 8.24
+    },
+    {
+      "word": "जिस",
+      "startSec": 8.54,
+      "endSec": 8.84
+    },
+    {
+      "word": "रास्ते",
+      "startSec": 8.84,
+      "endSec": 9.28
+    },
+    {
+      "word": "से",
+      "startSec": 9.28,
+      "endSec": 9.48
+    },
+    {
+      "word": "हम",
+      "startSec": 9.48,
+      "endSec": 9.72
+    },
+    {
+      "word": "आए",
+      "startSec": 9.72,
+      "endSec": 10.02
+    },
+    {
+      "word": "हैं",
+      "startSec": 10.02,
+      "endSec": 10.26
+    },
+    {
+      "word": "वहां",
+      "startSec": 10.4,
+      "endSec": 10.74
+    },
+    {
+      "word": "के",
+      "startSec": 10.74,
+      "endSec": 10.92
+    },
+    {
+      "word": "सारे",
+      "startSec": 10.92,
+      "endSec": 11.26
+    },
+    {
+      "word": "कांटे",
+      "startSec": 11.26,
+      "endSec": 11.66
+    },
+    {
+      "word": "और",
+      "startSec": 11.66,
+      "endSec": 11.84
+    },
+    {
+      "word": "पत्थर",
+      "startSec": 11.84,
+      "endSec": 12.18,
+      "emphasis": true
+    },
+    {
+      "word": "हटा",
+      "startSec": 12.18,
+      "endSec": 12.52
+    },
+    {
+      "word": "दीजिए",
+      "startSec": 12.52,
+      "endSec": 12.92
+    },
+    {
+      "word": "वन",
+      "startSec": 13.34,
+      "endSec": 13.56
+    },
+    {
+      "word": "देवी",
+      "startSec": 13.56,
+      "endSec": 13.98
+    },
+    {
+      "word": "ने",
+      "startSec": 13.98,
+      "endSec": 14.16
+    },
+    {
+      "word": "पूछा",
+      "startSec": 14.16,
+      "endSec": 14.62
+    },
+    {
+      "word": "प्रभु",
+      "startSec": 14.88,
+      "endSec": 15.36
+    },
+    {
+      "word": "क्या",
+      "startSec": 15.74,
+      "endSec": 15.98
+    },
+    {
+      "word": "आपके",
+      "startSec": 15.98,
+      "endSec": 16.36
+    },
+    {
+      "word": "भाई",
+      "startSec": 16.36,
+      "endSec": 16.66
+    },
+    {
+      "word": "इतने",
+      "startSec": 16.66,
+      "endSec": 17.02
+    },
+    {
+      "word": "कोमल",
+      "startSec": 17.02,
+      "endSec": 17.48,
+      "emphasis": true
+    },
+    {
+      "word": "हैं",
+      "startSec": 17.48,
+      "endSec": 17.72
+    },
+    {
+      "word": "कि",
+      "startSec": 17.72,
+      "endSec": 17.96
+    },
+    {
+      "word": "कांटे",
+      "startSec": 18.06,
+      "endSec": 18.42
+    },
+    {
+      "word": "भी",
+      "startSec": 18.42,
+      "endSec": 18.66
+    },
+    {
+      "word": "नहीं",
+      "startSec": 18.66,
+      "endSec": 18.9
+    },
+    {
+      "word": "सह",
+      "startSec": 18.9,
+      "endSec": 19.16
+    },
+    {
+      "word": "सकते",
+      "startSec": 19.16,
+      "endSec": 19.64
+    },
+    {
+      "word": "श्री",
+      "startSec": 19.9,
+      "endSec": 20.26
+    },
+    {
+      "word": "राम",
+      "startSec": 20.26,
+      "endSec": 20.6
+    },
+    {
+      "word": "मुस्कुराए",
+      "startSec": 20.6,
+      "endSec": 21.3
+    },
+    {
+      "word": "और",
+      "startSec": 21.4,
+      "endSec": 21.66
+    },
+    {
+      "word": "धीरे",
+      "startSec": 21.66,
+      "endSec": 22.06
+    },
+    {
+      "word": "से",
+      "startSec": 22.06,
+      "endSec": 22.28
+    },
+    {
+      "word": "बोले",
+      "startSec": 22.28,
+      "endSec": 22.7
+    },
+    {
+      "word": "नहीं",
+      "startSec": 23.16,
+      "endSec": 23.68
+    },
+    {
+      "word": "वे",
+      "startSec": 24.08,
+      "endSec": 24.3
+    },
+    {
+      "word": "मुझसे",
+      "startSec": 24.3,
+      "endSec": 24.76
+    },
+    {
+      "word": "भी",
+      "startSec": 24.76,
+      "endSec": 24.96
+    },
+    {
+      "word": "ज्यादा",
+      "startSec": 24.96,
+      "endSec": 25.32
+    },
+    {
+      "word": "मजबूत",
+      "startSec": 25.32,
+      "endSec": 25.86,
+      "emphasis": true
+    },
+    {
+      "word": "हैं",
+      "startSec": 25.86,
+      "endSec": 26.16
+    },
+    {
+      "word": "लेकिन",
+      "startSec": 26.54,
+      "endSec": 26.96
+    },
+    {
+      "word": "अगर",
+      "startSec": 26.96,
+      "endSec": 27.28
+    },
+    {
+      "word": "उन्होंने",
+      "startSec": 27.28,
+      "endSec": 27.68
+    },
+    {
+      "word": "ये",
+      "startSec": 27.68,
+      "endSec": 27.88
+    },
+    {
+      "word": "कांटे",
+      "startSec": 27.88,
+      "endSec": 28.26
+    },
+    {
+      "word": "देखे",
+      "startSec": 28.26,
+      "endSec": 28.66
+    },
+    {
+      "word": "तो",
+      "startSec": 29.08,
+      "endSec": 29.3
+    },
+    {
+      "word": "वो",
+      "startSec": 29.3,
+      "endSec": 29.56
+    },
+    {
+      "word": "खुद",
+      "startSec": 29.56,
+      "endSec": 29.94
+    },
+    {
+      "word": "को",
+      "startSec": 29.94,
+      "endSec": 30.12
+    },
+    {
+      "word": "कोसेंगे",
+      "startSec": 30.12,
+      "endSec": 30.56
+    },
+    {
+      "word": "कि",
+      "startSec": 30.56,
+      "endSec": 30.76
+    },
+    {
+      "word": "मेरी",
+      "startSec": 30.76,
+      "endSec": 31.08
+    },
+    {
+      "word": "इस",
+      "startSec": 31.08,
+      "endSec": 31.3
+    },
+    {
+      "word": "पीड़ा",
+      "startSec": 31.3,
+      "endSec": 31.74,
+      "emphasis": true
+    },
+    {
+      "word": "की",
+      "startSec": 31.74,
+      "endSec": 31.9
+    },
+    {
+      "word": "वजह",
+      "startSec": 31.9,
+      "endSec": 32.26
+    },
+    {
+      "word": "वे",
+      "startSec": 32.54,
+      "endSec": 32.78
+    },
+    {
+      "word": "हैं",
+      "startSec": 32.78,
+      "endSec": 33.1
+    },
+    {
+      "word": "और",
+      "startSec": 33.52,
+      "endSec": 33.74
+    },
+    {
+      "word": "भरत",
+      "startSec": 33.74,
+      "endSec": 34.12,
+      "emphasis": true
+    },
+    {
+      "word": "ने",
+      "startSec": 34.12,
+      "endSec": 34.3
+    },
+    {
+      "word": "भी",
+      "startSec": 34.3,
+      "endSec": 34.5
+    },
+    {
+      "word": "चौदह",
+      "startSec": 34.5,
+      "endSec": 34.9,
+      "emphasis": true
+    },
+    {
+      "word": "साल",
+      "startSec": 34.9,
+      "endSec": 35.22
+    },
+    {
+      "word": "जमीन",
+      "startSec": 35.22,
+      "endSec": 35.6
+    },
+    {
+      "word": "के",
+      "startSec": 35.6,
+      "endSec": 35.78
+    },
+    {
+      "word": "नीचे",
+      "startSec": 35.78,
+      "endSec": 36.14
+    },
+    {
+      "word": "रहकर",
+      "startSec": 36.14,
+      "endSec": 36.56
+    },
+    {
+      "word": "सिंहासन",
+      "startSec": 36.8,
+      "endSec": 37.38
+    },
+    {
+      "word": "पर",
+      "startSec": 37.38,
+      "endSec": 37.58
+    },
+    {
+      "word": "श्री",
+      "startSec": 37.58,
+      "endSec": 37.94
+    },
+    {
+      "word": "राम",
+      "startSec": 37.94,
+      "endSec": 38.28
+    },
+    {
+      "word": "की",
+      "startSec": 38.28,
+      "endSec": 38.48
+    },
+    {
+      "word": "पादुकाएं",
+      "startSec": 38.48,
+      "endSec": 39.06
+    },
+    {
+      "word": "रखीं",
+      "startSec": 39.06,
+      "endSec": 39.46
+    },
+    {
+      "word": "यही",
+      "startSec": 40.04,
+      "endSec": 40.38
+    },
+    {
+      "word": "है",
+      "startSec": 40.38,
+      "endSec": 40.6
+    },
+    {
+      "word": "एक",
+      "startSec": 40.76,
+      "endSec": 40.96
+    },
+    {
+      "word": "भाई",
+      "startSec": 40.96,
+      "endSec": 41.2
+    },
+    {
+      "word": "का",
+      "startSec": 41.2,
+      "endSec": 41.34
+    },
+    {
+      "word": "दूसरे",
+      "startSec": 41.34,
+      "endSec": 41.62
+    },
+    {
+      "word": "भाई",
+      "startSec": 41.62,
+      "endSec": 41.84
+    },
+    {
+      "word": "के",
+      "startSec": 41.84,
+      "endSec": 41.98
+    },
+    {
+      "word": "प्रति",
+      "startSec": 41.98,
+      "endSec": 42.14
+    },
+    {
+      "word": "सच्चा",
+      "startSec": 42.14,
+      "endSec": 42.24,
+      "emphasis": true
+    },
+    {
+      "word": "प्रेम",
+      "startSec": 42.24,
+      "endSec": 42.34,
+      "emphasis": true
+    }
+  ],
+  "sfx": []
+}

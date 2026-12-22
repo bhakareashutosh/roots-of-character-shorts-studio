@@ -1,0 +1,701 @@
+{
+  "title": "जाम्बवंत और हनुमान जी — जीवन में बुज़ुर्गों का महत्व",
+  "slug": "jambavan_hanuman_elders_v4_cinema_master",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 43.37,
+  "theme": "ancient-gold",
+  "brandingText": "Roots of Character  |  Ashutosh S. Bhakare",
+  "hookText": "Roots of Character:\nEthics from Ancient India",
+  "hookDurationSec": 5.2,
+  "bloomAtSecs": [
+    17.8,
+    34.8
+  ],
+  "closingCard": {
+    "lines": [
+      "बुज़ुर्गों का सम्मान करें।",
+      "अपनी जड़ों को सहेजें।"
+    ],
+    "author": "— आशुतोष एस. भाकरे",
+    "startSec": 35.05
+  },
+  "voiceover": "assets/jambavan_hanuman_elders/final_audio_v4_master.wav",
+  "voiceoverVolume": 1.0,
+  "particles": true,
+  "progressBar": true,
+  "vignette": true,
+  "captionChunkSize": 3,
+  "scenes": [
+    {
+      "id": "s1",
+      "media": "assets/jambavan_hanuman_elders/video_01.mp4",
+      "mediaType": "video",
+      "startSec": 0.0,
+      "endSec": 6.86,
+      "motion": "zoom-in",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "media": "assets/jambavan_hanuman_elders/scene_02.jpg",
+      "mediaType": "image",
+      "startSec": 6.86,
+      "endSec": 11.08,
+      "motion": "pan-right",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.5
+    },
+    {
+      "id": "s3",
+      "media": "assets/jambavan_hanuman_elders/video_03.mp4",
+      "mediaType": "video",
+      "startSec": 11.08,
+      "endSec": 17.8,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.5
+    },
+    {
+      "id": "s4",
+      "media": "assets/jambavan_hanuman_elders/video_04.mp4",
+      "mediaType": "video",
+      "startSec": 17.8,
+      "endSec": 25.32,
+      "motion": "zoom-in",
+      "transition": "flash",
+      "transitionDurationSec": 0.45
+    },
+    {
+      "id": "s5",
+      "media": "assets/jambavan_hanuman_elders/video_05.mp4",
+      "mediaType": "video",
+      "startSec": 25.32,
+      "endSec": 28.98,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.55
+    },
+    {
+      "id": "s6",
+      "media": "assets/jambavan_hanuman_elders/video_06.mp4",
+      "mediaType": "video",
+      "startSec": 28.98,
+      "endSec": 34.8,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.5
+    },
+    {
+      "id": "s7",
+      "media": "assets/jambavan_hanuman_elders/video_07.mp4",
+      "mediaType": "video",
+      "startSec": 34.8,
+      "endSec": 43.37,
+      "motion": "zoom-in",
+      "transition": "crossfade",
+      "transitionDurationSec": 0.6
+    }
+  ],
+  "captions": [
+    {
+      "word": "क्या",
+      "startSec": 0.08,
+      "endSec": 0.22
+    },
+    {
+      "word": "आप",
+      "startSec": 0.24,
+      "endSec": 0.44
+    },
+    {
+      "word": "जानते",
+      "startSec": 0.48,
+      "endSec": 0.94
+    },
+    {
+      "word": "हैं?",
+      "startSec": 0.94,
+      "endSec": 1.18
+    },
+    {
+      "word": "एक",
+      "startSec": 1.9,
+      "endSec": 2.14
+    },
+    {
+      "word": "श्राप",
+      "startSec": 2.16,
+      "endSec": 2.5
+    },
+    {
+      "word": "की",
+      "startSec": 2.52,
+      "endSec": 2.64
+    },
+    {
+      "word": "वजह",
+      "startSec": 2.64,
+      "endSec": 2.98
+    },
+    {
+      "word": "से",
+      "startSec": 2.98,
+      "endSec": 3.12
+    },
+    {
+      "word": "महाबली",
+      "startSec": 3.16,
+      "endSec": 3.66
+    },
+    {
+      "word": "हनुमान",
+      "startSec": 3.7,
+      "endSec": 4.22,
+      "emphasis": true
+    },
+    {
+      "word": "भी",
+      "startSec": 4.22,
+      "endSec": 4.38
+    },
+    {
+      "word": "अपनी",
+      "startSec": 4.42,
+      "endSec": 4.7
+    },
+    {
+      "word": "असीमित",
+      "startSec": 4.72,
+      "endSec": 5.16,
+      "emphasis": true
+    },
+    {
+      "word": "शक्तियां",
+      "startSec": 5.18,
+      "endSec": 5.64,
+      "emphasis": true
+    },
+    {
+      "word": "भूल",
+      "startSec": 5.64,
+      "endSec": 5.86
+    },
+    {
+      "word": "गए",
+      "startSec": 5.86,
+      "endSec": 6.08
+    },
+    {
+      "word": "थे।",
+      "startSec": 6.08,
+      "endSec": 6.3
+    },
+    {
+      "word": "लंका",
+      "startSec": 6.86,
+      "endSec": 7.24
+    },
+    {
+      "word": "पार",
+      "startSec": 7.24,
+      "endSec": 7.46
+    },
+    {
+      "word": "करने",
+      "startSec": 7.46,
+      "endSec": 7.74
+    },
+    {
+      "word": "से",
+      "startSec": 7.74,
+      "endSec": 7.88
+    },
+    {
+      "word": "पहले",
+      "startSec": 7.88,
+      "endSec": 8.24
+    },
+    {
+      "word": "वे",
+      "startSec": 8.34,
+      "endSec": 8.54
+    },
+    {
+      "word": "समुद्र",
+      "startSec": 8.54,
+      "endSec": 8.94
+    },
+    {
+      "word": "किनारे",
+      "startSec": 8.94,
+      "endSec": 9.38
+    },
+    {
+      "word": "चुपचाप",
+      "startSec": 9.42,
+      "endSec": 9.94
+    },
+    {
+      "word": "बैठे",
+      "startSec": 9.98,
+      "endSec": 10.32
+    },
+    {
+      "word": "थे।",
+      "startSec": 10.32,
+      "endSec": 10.54
+    },
+    {
+      "word": "तभी",
+      "startSec": 11.08,
+      "endSec": 11.44
+    },
+    {
+      "word": "वानर",
+      "startSec": 11.46,
+      "endSec": 11.84
+    },
+    {
+      "word": "सेना",
+      "startSec": 11.84,
+      "endSec": 12.18
+    },
+    {
+      "word": "के",
+      "startSec": 12.18,
+      "endSec": 12.3
+    },
+    {
+      "word": "सबसे",
+      "startSec": 12.3,
+      "endSec": 12.72
+    },
+    {
+      "word": "बुजुर्ग",
+      "startSec": 12.76,
+      "endSec": 13.2
+    },
+    {
+      "word": "जाम्बवंत",
+      "startSec": 13.34,
+      "endSec": 13.92,
+      "emphasis": true
+    },
+    {
+      "word": "जी",
+      "startSec": 13.92,
+      "endSec": 14.04
+    },
+    {
+      "word": "आगे",
+      "startSec": 14.08,
+      "endSec": 14.36
+    },
+    {
+      "word": "आए।",
+      "startSec": 14.36,
+      "endSec": 14.62
+    },
+    {
+      "word": "उन्होंने",
+      "startSec": 15.1,
+      "endSec": 15.42
+    },
+    {
+      "word": "हनुमान",
+      "startSec": 15.44,
+      "endSec": 15.9,
+      "emphasis": true
+    },
+    {
+      "word": "जी",
+      "startSec": 15.9,
+      "endSec": 16.06
+    },
+    {
+      "word": "को",
+      "startSec": 16.06,
+      "endSec": 16.2
+    },
+    {
+      "word": "कोई",
+      "startSec": 16.2,
+      "endSec": 16.42
+    },
+    {
+      "word": "नई",
+      "startSec": 16.44,
+      "endSec": 16.66
+    },
+    {
+      "word": "ताकत",
+      "startSec": 16.7,
+      "endSec": 17.06,
+      "emphasis": true
+    },
+    {
+      "word": "नहीं",
+      "startSec": 17.06,
+      "endSec": 17.26
+    },
+    {
+      "word": "दी,",
+      "startSec": 17.26,
+      "endSec": 17.46
+    },
+    {
+      "word": "उन्होंने",
+      "startSec": 17.8,
+      "endSec": 18.2
+    },
+    {
+      "word": "बस",
+      "startSec": 18.24,
+      "endSec": 18.52
+    },
+    {
+      "word": "उन्हें",
+      "startSec": 18.52,
+      "endSec": 18.72
+    },
+    {
+      "word": "याद",
+      "startSec": 18.72,
+      "endSec": 18.96,
+      "emphasis": true
+    },
+    {
+      "word": "दिलाया",
+      "startSec": 18.96,
+      "endSec": 19.34
+    },
+    {
+      "word": "कि",
+      "startSec": 19.42,
+      "endSec": 19.56
+    },
+    {
+      "word": "वे",
+      "startSec": 19.56,
+      "endSec": 19.74
+    },
+    {
+      "word": "असल",
+      "startSec": 19.74,
+      "endSec": 20.1
+    },
+    {
+      "word": "में",
+      "startSec": 20.1,
+      "endSec": 20.24
+    },
+    {
+      "word": "कौन",
+      "startSec": 20.24,
+      "endSec": 20.48,
+      "emphasis": true
+    },
+    {
+      "word": "हैं।",
+      "startSec": 20.48,
+      "endSec": 20.7
+    },
+    {
+      "word": "इसीलिए",
+      "startSec": 21.5,
+      "endSec": 22.02
+    },
+    {
+      "word": "जीवन",
+      "startSec": 22.08,
+      "endSec": 22.42
+    },
+    {
+      "word": "में",
+      "startSec": 22.42,
+      "endSec": 22.56
+    },
+    {
+      "word": "बुजुर्गों",
+      "startSec": 22.7,
+      "endSec": 23.24
+    },
+    {
+      "word": "का",
+      "startSec": 23.24,
+      "endSec": 23.36
+    },
+    {
+      "word": "होना",
+      "startSec": 23.36,
+      "endSec": 23.64
+    },
+    {
+      "word": "बेहद",
+      "startSec": 23.64,
+      "endSec": 24.04
+    },
+    {
+      "word": "जरूरी",
+      "startSec": 24.06,
+      "endSec": 24.52
+    },
+    {
+      "word": "है।",
+      "startSec": 24.52,
+      "endSec": 24.7
+    },
+    {
+      "word": "जब",
+      "startSec": 25.32,
+      "endSec": 25.56
+    },
+    {
+      "word": "जिंदगी",
+      "startSec": 25.56,
+      "endSec": 26.04
+    },
+    {
+      "word": "की",
+      "startSec": 26.04,
+      "endSec": 26.16
+    },
+    {
+      "word": "मुश्किलों",
+      "startSec": 26.16,
+      "endSec": 26.74
+    },
+    {
+      "word": "में",
+      "startSec": 26.74,
+      "endSec": 26.88
+    },
+    {
+      "word": "हम",
+      "startSec": 27.02,
+      "endSec": 27.24
+    },
+    {
+      "word": "खुद",
+      "startSec": 27.24,
+      "endSec": 27.5
+    },
+    {
+      "word": "पर",
+      "startSec": 27.5,
+      "endSec": 27.7
+    },
+    {
+      "word": "शक",
+      "startSec": 27.7,
+      "endSec": 27.9
+    },
+    {
+      "word": "करने",
+      "startSec": 27.9,
+      "endSec": 28.26
+    },
+    {
+      "word": "लगते",
+      "startSec": 28.26,
+      "endSec": 28.62
+    },
+    {
+      "word": "हैं,",
+      "startSec": 28.62,
+      "endSec": 28.84
+    },
+    {
+      "word": "तब",
+      "startSec": 28.98,
+      "endSec": 29.2
+    },
+    {
+      "word": "हमारे",
+      "startSec": 29.2,
+      "endSec": 29.58
+    },
+    {
+      "word": "बुजुर्ग",
+      "startSec": 29.58,
+      "endSec": 30.08
+    },
+    {
+      "word": "ही",
+      "startSec": 30.08,
+      "endSec": 30.22
+    },
+    {
+      "word": "हमें",
+      "startSec": 30.22,
+      "endSec": 30.42
+    },
+    {
+      "word": "वो",
+      "startSec": 30.82,
+      "endSec": 31.02
+    },
+    {
+      "word": "ताकत",
+      "startSec": 31.02,
+      "endSec": 31.36,
+      "emphasis": true
+    },
+    {
+      "word": "याद",
+      "startSec": 31.36,
+      "endSec": 31.6,
+      "emphasis": true
+    },
+    {
+      "word": "दिलाते",
+      "startSec": 31.6,
+      "endSec": 32.06
+    },
+    {
+      "word": "हैं",
+      "startSec": 32.06,
+      "endSec": 32.26
+    },
+    {
+      "word": "जो",
+      "startSec": 32.26,
+      "endSec": 32.42
+    },
+    {
+      "word": "हमारे",
+      "startSec": 32.42,
+      "endSec": 32.74
+    },
+    {
+      "word": "अंदर",
+      "startSec": 32.74,
+      "endSec": 33.1
+    },
+    {
+      "word": "पहले",
+      "startSec": 33.22,
+      "endSec": 33.62
+    },
+    {
+      "word": "से",
+      "startSec": 33.62,
+      "endSec": 33.78
+    },
+    {
+      "word": "होती",
+      "startSec": 33.78,
+      "endSec": 34.1
+    },
+    {
+      "word": "है।",
+      "startSec": 34.1,
+      "endSec": 34.34
+    },
+    {
+      "word": "वे",
+      "startSec": 34.8,
+      "endSec": 35.0
+    },
+    {
+      "word": "सिर्फ",
+      "startSec": 35.0,
+      "endSec": 35.38
+    },
+    {
+      "word": "उम्र",
+      "startSec": 35.48,
+      "endSec": 35.8
+    },
+    {
+      "word": "में",
+      "startSec": 35.8,
+      "endSec": 35.94
+    },
+    {
+      "word": "बड़े",
+      "startSec": 35.94,
+      "endSec": 36.3
+    },
+    {
+      "word": "नहीं",
+      "startSec": 36.3,
+      "endSec": 36.56
+    },
+    {
+      "word": "होते,",
+      "startSec": 36.56,
+      "endSec": 36.88
+    },
+    {
+      "word": "वो",
+      "startSec": 37.0,
+      "endSec": 37.16
+    },
+    {
+      "word": "हमारे",
+      "startSec": 37.16,
+      "endSec": 37.54
+    },
+    {
+      "word": "जीवन",
+      "startSec": 37.54,
+      "endSec": 37.94
+    },
+    {
+      "word": "के",
+      "startSec": 37.94,
+      "endSec": 38.08
+    },
+    {
+      "word": "जाम्बवंत",
+      "startSec": 38.08,
+      "endSec": 38.68,
+      "emphasis": true
+    },
+    {
+      "word": "हैं।",
+      "startSec": 38.68,
+      "endSec": 38.9
+    },
+    {
+      "word": "उनका",
+      "startSec": 38.96,
+      "endSec": 39.26
+    },
+    {
+      "word": "सम्मान",
+      "startSec": 39.26,
+      "endSec": 39.68,
+      "emphasis": true
+    },
+    {
+      "word": "करें",
+      "startSec": 39.68,
+      "endSec": 39.92
+    },
+    {
+      "word": "और",
+      "startSec": 39.92,
+      "endSec": 40.06
+    },
+    {
+      "word": "उनकी",
+      "startSec": 40.06,
+      "endSec": 40.26
+    },
+    {
+      "word": "बात",
+      "startSec": 40.26,
+      "endSec": 40.42
+    },
+    {
+      "word": "सुनें।",
+      "startSec": 40.42,
+      "endSec": 40.57
+    }
+  ],
+  "sfx": []
+}

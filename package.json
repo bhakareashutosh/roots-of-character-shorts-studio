@@ -1,0 +1,28 @@
+{
+  "name": "shorts-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first AI Shorts / Reels / TikTok Video Production Studio (Remotion + FFmpeg + Edge-TTS + Procedural SFX + AI Visuals)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ShortVideo output/short.mp4 --props=project/storyboard.json",
+    "still": "remotion still src/index.ts ShortVideo output/preview.png --frame=45 --props=project/storyboard.json",
+    "check:remotion": "remotion compositions src/index.ts --props=project/storyboard.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "edge-tts-universal": "^1.4.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
